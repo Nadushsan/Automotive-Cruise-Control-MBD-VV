@@ -66,7 +66,7 @@ the system's response to external disturbances.
 
 ## Performance Visualization
 
-![Performance](results/Cruise_Control_Performance.png)
+![Performance](Cruise_Control_Performance.png)
 
 ## Project Structure
 
